@@ -1,0 +1,6 @@
+# ONI mod metadata. Keep staticID stable once the mod is published.
+title: FrostCreeper
+description: >
+  Bio-engineered cooling vine/creeper concept.
+  Initial scaffold with no gameplay implementation yet.
+staticID: FrostCreeper

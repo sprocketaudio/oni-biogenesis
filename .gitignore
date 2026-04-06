@@ -1,0 +1,32 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+out/
+artifacts/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio / Rider / ReSharper
+.vs/
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# Logs / test artifacts
+*.log
+TestResults/
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+
+# OS files
+.DS_Store
+Thumbs.db
